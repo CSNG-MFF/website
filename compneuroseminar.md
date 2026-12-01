@@ -31,7 +31,7 @@ To obtain credits, it is required to attend at least 10 seminars, actively parti
 |10.11 | Dean's Day
 |17.11 | Day of Struggle for Freedom and Democracy and International Students' Day
 |24.11 | Debapriya Sengupta | [Decoding dynamic visual scenes across the brain hierarchy](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1012297) | Charles University |
-|1.12 | Ján Antolík | | Charles University |
+|8.12 | Ján Antolík | | Charles University |
 
 
 ### Past talks
