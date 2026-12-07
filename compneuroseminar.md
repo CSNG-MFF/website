@@ -31,7 +31,7 @@ To obtain credits, it is required to attend at least 10 seminars, actively parti
 |10.11 | Dean's Day
 |17.11 | Day of Struggle for Freedom and Democracy and International Students' Day
 |24.11 | Debapriya Sengupta | [Decoding dynamic visual scenes across the brain hierarchy](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1012297) | Charles University |
-|8.12 | Ján Antolík | | Charles University |
+|8.12 | Ján Antolík | [Optotagging in primate cortex uncovers excitatory and inhibitory neuron specializations in form vision](https://www.nature.com/articles/s41467-026-76521-4) | Charles University |
 
 
 ### Past talks
